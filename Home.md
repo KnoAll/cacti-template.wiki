@@ -1,7 +1,8 @@
 # Welcome to the cacti-template wiki!
 
 * All usernames/passwords are cacti/cacti ****accept for the web UI, which is admin and Cactipw1!****
-* Cacti interface is at http://localhost/cacti
+* Cacti interface is at http://host/cacti
+* If you are having permissions issues with the RRD files, please run the upgrade script with --fix-permissions
 * If you are wanting a remote poller you MUST use a clean database upon install.
-* Smokeping (virtual appliance only) interface is at http://localhost/smokeping/smokeping.cgi
+* Smokeping interface is at http://host/smokeping/smokeping.cgi
 
