@@ -7,6 +7,8 @@
 * You can also disable 'Structured RRD Paths' in Configuration > Settings > Data > Data Location to avoid the RRD permissions issue.
 * To backup your data at any time run the upgrade script with 
 `./cacti-upgrade.sh --backup-data`
+* To restore data from a previous Cacti backup run the upgrade script with
+`./cacti-upgrade.sh --restore-data`
 * If you are wanting a remote poller you MUST use a clean database upon install.
 * Smokeping interface is at http://host/smokeping/smokeping.cgi
 
